@@ -96,6 +96,9 @@ body:not(.invitation-open) #celestial-sky i,body.invitation-open #entry-celestia
 .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.gallery-grid .photo-frame:nth-child(3n+2){margin-top:24px}.gallery-grid .photo-frame:nth-child(3n+3){margin-top:10px}
 .gallery-grid .photo-frame img{object-position:center;transition:transform 1s cubic-bezier(.18,.7,.2,1)}.gallery-grid .photo-frame.visible img{animation:photo-cinema 1.7s ease-out both}
 @keyframes photo-cinema{from{transform:scale(1.06)}to{transform:scale(1)}}
+.gallery-more{text-align:center;margin:34px auto 0}
+.gallery-more p{margin:0 0 12px;color:#c8d5e9;font-size:.82rem;letter-spacing:.07em}
+.gallery-more button:focus-visible,.gallery-grid button:focus-visible{outline:2px solid #d5e2ff;outline-offset:5px}
 .gallery-controls{display:flex;align-items:center;justify-content:center;gap:22px;padding-top:10px;color:#dae5fa;font-size:.8rem}.gallery-controls button{margin:0;min-width:42px;min-height:42px;font-size:1.4rem;line-height:1}
 @media(max-width:680px){.cover-portrait{width:min(72%,210px);margin-bottom:23px}.has-cover-photo .hero-arch{padding-top:44px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-grid .photo-frame:nth-child(n){margin-top:0}.gallery-grid .photo-frame:nth-child(even){margin-top:15px}}
 @media(prefers-reduced-motion:reduce){.cover-portrait,.gallery-grid .photo-frame img{animation:none!important}}
@@ -251,7 +254,11 @@ body.motion-prepared.invitation-open #home .hero-arch:before{box-shadow:0 0 26px
 <section class="section paper" id="details"><div class="wedding-section-frame" aria-hidden="true"><svg class="frame-corner frame-tl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-tr" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-bl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-br" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-crown frame-top" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg><svg class="frame-crown frame-bottom" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg></div><div class="shell"><div class="section-head"><p class="eyebrow">A few little things</p><h2>Good to know</h2></div><div class="detail-grid gift-grid"><div class="detail-box"><p class="eyebrow">With gratitude</p><h3>Gift guide</h3><p id="gift-note"></p><div class="gift-qr" id="gift-qr" hidden><p class="eyebrow">A little blessing</p><h3>Scan to send a gift</h3><div class="gift-qr-image"><img id="gift-qr-image" alt="Wedding monetary gift payment QR code" decoding="async"></div><p>For your convenience, you may scan this QR code using your payment app. Kindly verify the recipient before sending.</p><a id="gift-qr-open" class="btn gift-qr-open" target="_blank" rel="noopener noreferrer">Open QR code ↗</a></div></div></div><div class="faq" id="faq" style="margin-top:40px"></div></div></section>
 <section class="section rsvp" id="rsvp"><div class="wedding-section-frame" aria-hidden="true"><svg class="frame-corner frame-tl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-tr" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-bl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-br" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-crown frame-top" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg><svg class="frame-crown frame-bottom" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg></div><div class="stars" aria-hidden="true"></div><div class="shell"><div class="rsvp-inner"><svg class="moon" aria-hidden="true"><use href="#moon"/></svg><p class="eyebrow">Your presence is our joy</p><h2 class="sr-only">RSVP</h2><p>It would mean the world to have you there as we begin our life together.</p><div class="rsvp-deadline"><span class="eyebrow">Kindly respond by</span><strong>December 25, 2026</strong></div><p>As seats are reserved for our invited guests, we kindly ask that you confirm your attendance by the date above. Thank you for celebrating with us.</p><div class="actions"><a class="btn primary" id="rsvp-link" hidden target="_blank" rel="noopener noreferrer">Confirm your attendance ↗</a><button class="btn" id="rsvp-disabled" hidden disabled>Kindly confirm via Messenger</button><button class="btn" id="share">Share invitation</button></div><p class="small" id="rsvp-note" role="status"></p><div class="rsvp-messenger"><span class="eyebrow">Prefer to reply on Messenger?</span><p>You may also message either of us directly on Facebook Messenger.</p><div class="contact-names"><span>Justine Galicia</span><span>Marielle Ramos</span></div></div></div></div></section>
 <section id="cinematic-forever" class="cinematic-panel cinematic-landscape" data-cinematic-stem="JRL08238_result" hidden aria-label="Justine Froi and Marielle together in a black-and-white evening portrait"><figure class="cinematic-figure"><div class="cinematic-mount"><svg class="cinematic-corner cinematic-tl" viewBox="0 0 124 124" aria-hidden="true"><use href="#wedding-frame-corner"/></svg><svg class="cinematic-corner cinematic-tr" viewBox="0 0 124 124" aria-hidden="true"><use href="#wedding-frame-corner"/></svg><svg class="cinematic-corner cinematic-bl" viewBox="0 0 124 124" aria-hidden="true"><use href="#wedding-frame-corner"/></svg><svg class="cinematic-corner cinematic-br" viewBox="0 0 124 124" aria-hidden="true"><use href="#wedding-frame-corner"/></svg><div class="cinematic-picture"><img alt="Justine Froi and Marielle together in a black-and-white evening portrait" decoding="async"></div></div><figcaption><span aria-hidden="true">✧</span><p>In every lifetime, I would choose you.</p><span aria-hidden="true">✧</span></figcaption></figure></section>
-<section class="section gallery" id="gallery"><div class="wedding-section-frame" aria-hidden="true"><svg class="frame-corner frame-tl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-tr" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-bl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-br" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-crown frame-top" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg><svg class="frame-crown frame-bottom" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg></div><div class="shell"><div class="section-head"><p class="eyebrow">Chapter three / Our memories</p><h2 class="metal">Moments in time</h2><p>Little moments, beautiful memories, and a lifetime still to come.</p></div><div class="gallery-grid" id="gallery-grid"></div></div></section>
+<section class="section gallery" id="gallery"><div class="wedding-section-frame" aria-hidden="true"><svg class="frame-corner frame-tl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-tr" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-bl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-br" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-crown frame-top" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg><svg class="frame-crown frame-bottom" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg></div><div class="shell"><div class="section-head"><p class="eyebrow">Chapter three / Our memories</p><h2 class="metal">Moments in time</h2><p>Little moments, beautiful memories, and a lifetime still to come.</p></div><div class="gallery-grid" id="gallery-grid"></div>
+<div class="gallery-more" id="gallery-more" hidden>
+  <p id="photo-count" role="status" aria-live="polite"></p>
+  <button type="button" class="btn" id="more-photos" aria-controls="gallery-grid">View more photos</button>
+</div></div></section>
 </main><footer><div class="wedding-section-frame" aria-hidden="true"><svg class="frame-corner frame-tl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-tr" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-bl" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-corner frame-br" viewBox="0 0 124 124" aria-hidden="true" focusable="false"><use href="#wedding-frame-corner"/></svg><svg class="frame-crown frame-top" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg><svg class="frame-crown frame-bottom" viewBox="0 0 150 28" focusable="false"><use href="#wedding-frame-crown"/></svg></div><p class="eyebrow">With all our love</p><h3 class="metal" id="footer-names"></h3><p>Thank you for being part of our forever.</p><p>Written in the stars. Sealed with love.</p></footer>
 <div class="floating"><button id="music" aria-label="Play background music" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-3-3c1.6 0 3 .9 3 3ZM21 16a3 3 0 1 1-3-3c1.6 0 3 .9 3 3Z"/></svg></button><button id="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 14 7-7 7 7"/></svg></button></div></div>
 <audio id="soundtrack" loop preload="none"></audio><div class="notice" id="notice" role="status" hidden></div><dialog id="lightbox" aria-label="Wedding photograph"><button id="close-photo">Close ×</button><img id="large-photo" alt=""><div class="gallery-controls"><button type="button" id="gallery-prev" aria-label="Previous photograph">‹</button><span id="gallery-position" aria-live="polite"></span><button type="button" id="gallery-next" aria-label="Next photograph">›</button></div></dialog>
@@ -400,7 +407,19 @@ text("date-label",WEDDING.dateLabel||dateLabel);
 function countdown(){if(!hasDate){text("countdown-note","The countdown begins once our date is confirmed.");return}const seconds=Math.max(0,Math.floor((weddingDate-Date.now())/1000));const values=[Math.floor(seconds/86400),Math.floor(seconds%86400/3600),Math.floor(seconds%3600/60),seconds%60];["days","hours","minutes","seconds"].forEach((id,i)=>text(id,String(values[i]).padStart(2,"0")));text("countdown-note",seconds===0?"Our forever has begun.":"Every second brings us closer.");}
 countdown();if(hasDate)setInterval(countdown,1000);
 WEDDING.story.forEach(p=>$("story-text").append(create("p","",p)));
-function addPhoto(frame,src,alt){const url=safeUrl(src);if(!url)return;const img=create("img");img.alt=alt;img.loading="lazy";img.decoding="async";img.addEventListener("load",()=>{frame.querySelector(".photo-art")?.setAttribute("hidden","");frame.classList.add("photo-loaded")});img.addEventListener("error",()=>img.remove());img.src=url;frame.prepend(img);}
+function addPhoto(frame,src,alt,fallback=""){const url=safeUrl(src);if(!url)return;const img=create("img");img.alt=alt;img.loading="lazy";img.decoding="async";img.addEventListener("load",()=>{frame.querySelector(".photo-art")?.setAttribute("hidden","");frame.classList.add("photo-loaded")});img.addEventListener("error",()=>{
+  if(fallback && safeUrl(fallback) && safeUrl(fallback)!==img.src){img.src=safeUrl(fallback);fallback=""}
+  else img.remove();
+ });img.src=url;frame.prepend(img);}
+// An older deployment may only have the original image files.
+const mediaInfo=(async()=>{
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),3500);
+ try{
+  const r=await fetch("photos/invitation-media.json",{cache:"no-cache",signal:controller.signal});
+  return r.ok?await r.json():null;
+ }catch{return null}finally{clearTimeout(timer)}
+})();
 const photoExtensions=["webp","jpg","jpeg","png"];
 async function findPhoto(stem){
   for(const ext of photoExtensions){
@@ -410,11 +429,29 @@ async function findPhoto(stem){
   }return "";
 }
 async function preparePortraits(){
- const [cover,story]=await Promise.all([WEDDING.coverPhoto||findPhoto("cover"),WEDDING.storyPhoto||findPhoto("story")]);
+ const assets=await mediaInfo;
+ const [cover,story]=await Promise.all([WEDDING.coverPhoto||assets?.cover||findPhoto("cover"),WEDDING.storyPhoto||assets?.story||findPhoto("story")]);
  if(cover){const img=$("cover-image");img.addEventListener("load",()=>{const portrait=$("cover-portrait");portrait.hidden=false;$("home").classList.add("has-cover-photo");if(motionPrepared)registerMotionTarget(portrait,"photo",120);},{once:true});img.src=safeUrl(cover);}
  if(story)addPhoto($("story-photo"),story,names);
 }
-preparePortraits().catch(()=>{});
+// The sealed invitation does not need the photos from later chapters.
+function loadNear(element,task){
+ const run=()=>task().catch(()=>{});
+ if(!element||!("IntersectionObserver" in window)){run();return}
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(e=>e.isIntersecting)){observer.disconnect();run()}
+ },{rootMargin:"700px 0px"});
+ observer.observe(element);
+}
+function prepareMedia(){
+ preparePortraits().catch(()=>{});
+ loadNear($("attire"),prepareAttireGuide);
+ loadNear($("details"),prepareGiftQR);
+ document.querySelectorAll(".cinematic-panel").forEach(panel=>{
+  loadNear(panel.previousElementSibling,()=>loadCinematicPanel(panel));
+ });
+ discoverGallery().catch(()=>{});
+}
 async function prepareAttireGuide(){
   const figure=$("attire-guide"),img=$("attire-guide-image"),link=$("attire-guide-link");
   for(const url of ["photos/attire-guide.webp","photos/attire-guide.png","photos/attire-guide.jpg","photos/attire-guide.jpeg","photos/Midnight%20Blue%20Semi-Formal%20Guide(1).png"]){
@@ -431,15 +468,13 @@ async function prepareAttireGuide(){
   }
   img.removeAttribute("src");
 }
-queueMicrotask(()=>prepareAttireGuide().catch(()=>{}));
+
 
 async function prepareGiftQR(){
-  for(const ext of ["png","jpg","jpeg","webp"]){
-    const url="qr/gift."+ext;
-    const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),3000);
+  const assets=await mediaInfo;
+  const choices=assets?.qr?[assets.qr]:["png","jpg","jpeg","webp"].map(ext=>"qr/gift."+ext);
+  for(const url of choices){
     try{
-      const response=await fetch(url,{method:"HEAD",cache:"no-cache",signal:controller.signal});
-      if(!response.ok||!/^image\//i.test(response.headers.get("content-type")||""))continue;
       const img=$("gift-qr-image");
       const loaded=await new Promise(resolve=>{img.onload=()=>resolve(true);img.onerror=()=>resolve(false);img.src=url;});
       if(!loaded)continue;
@@ -447,10 +482,10 @@ async function prepareGiftQR(){
       const box=$("gift-qr");box.hidden=false;
       if(motionPrepared)registerMotionTarget(box,"scale",100);
       return;
-    }catch{}finally{clearTimeout(timeout)}
+    }catch{}
   }
 }
-queueMicrotask(()=>prepareGiftQR().catch(()=>{}));
+
 async function loadCinematicPanel(panel){
   const img=panel.querySelector("img");
   const stem=panel.dataset.cinematicStem;
@@ -475,7 +510,7 @@ async function loadCinematicPanel(panel){
   }
   img.removeAttribute("src");
 }
-queueMicrotask(()=>document.querySelectorAll(".cinematic-panel").forEach(panel=>loadCinematicPanel(panel).catch(()=>{})));
+
 
 
 ["ceremony","reception"].forEach(key=>{const d=WEDDING[key];text(key+"-time",d.time||"Time to be announced");text(key+"-venue",[d.venue,d.address].filter(Boolean).join(" · ")||"Venue to be announced");const u=externalUrl(d.map);if(u){$(key+"-map").href=u;$(key+"-map").hidden=false}});
@@ -494,21 +529,34 @@ function openGalleryPhoto(index){
  if(!$("lightbox").open)$("lightbox").showModal();
 }
 let currentGalleryIndex=0;
+const galleryPageSize=9;
 function renderGallery(items){
  activeGallery=items.filter(item=>safeUrl(item.src));
- const root=$("gallery-grid");
- const old=[...root.children];if(typeof motionObserver!=="undefined"&&motionObserver)old.forEach(el=>motionObserver.unobserve(el));
- root.replaceChildren();
- const entries=activeGallery;
- entries.forEach((item,i)=>{
-  const url=safeUrl(item.src),frame=create(url?"button":"div","photo-frame"),art=create("div","photo-art");
-  art.innerHTML='<svg viewBox="0 0 120 100" aria-hidden="true"><use href="#'+["rings","moon","botanical"][i%3]+'"/></svg>';
-  art.append(create("small","","Our memories"));frame.append(art);
-  if(url){frame.type="button";frame.setAttribute("aria-label","View couple photograph "+(i+1));addPhoto(frame,item.src,item.alt||"Justine Froi and Marielle — photograph "+(i+1));frame.addEventListener("click",()=>openGalleryPhoto(i));}
-  root.append(frame);
-  if(typeof motionObserver!=="undefined"&&motionObserver){frame.classList.add("reveal","reveal-photo");frame.style.setProperty("--reveal-delay",Math.min(i%3,2)*100+"ms");motionObserver.observe(frame)}
- });
+ $("gallery-grid").textContent="";
+ appendPhotos(false);
 }
+function appendPhotos(focusNew){
+ const root=$("gallery-grid"),start=root.childElementCount;
+ const end=Math.min(start+galleryPageSize,activeGallery.length);
+ for(let i=start;i<end;i++){
+  const item=activeGallery[i],frame=create("button","photo-frame"),art=create("div","photo-art");
+  art.innerHTML='<svg viewBox="0 0 120 100" aria-hidden="true"><use href="#'+["rings","moon","botanical"][i%3]+'"/></svg>';
+  art.append(create("small","","Our memories"));
+  frame.append(art);
+  frame.type="button";
+  frame.setAttribute("aria-label","View couple photograph "+(i+1));
+  addPhoto(frame,safeUrl(item.thumb)||item.src,item.alt||"Couple photograph "+(i+1),item.src);
+  frame.addEventListener("click",()=>openGalleryPhoto(i));
+  root.append(frame);
+  if(motionPrepared)registerMotionTarget(frame,"photo",Math.min(i%3,2)*100);
+ }
+ $("gallery-more").hidden=activeGallery.length<=galleryPageSize;
+ $("more-photos").hidden=end===activeGallery.length;
+ text("photo-count",end+" of "+activeGallery.length+" photos");
+ if(focusNew && end>start)root.children[start].focus({preventScroll:true});
+ updateProgress();
+}
+$("more-photos").addEventListener("click",()=>appendPhotos(true));
 async function discoverGallery(){
  if(WEDDING.gallery.length){renderGallery(WEDDING.gallery);return}
  try{
@@ -518,15 +566,11 @@ async function discoverGallery(){
    if(Array.isArray(manifest)&&manifest.length){renderGallery(manifest.filter(item=>typeof item.src==="string"&&item.src.startsWith("photos/")));return}
   }
  }catch{}
- const slots=Array.from({length:20},(_,i)=>"gallery-"+String(i+1).padStart(2,"0"));
- const images=[];
- for(let i=0;i<slots.length;i+=5){
-  const found=await Promise.all(slots.slice(i,i+5).map(findPhoto));found.forEach((src,j)=>{if(src)images.push({src,alt:"Justine Froi and Marielle — photograph "+(i+j+1)})});
- }
- if(images.length)renderGallery(images);
+ // A failed manifest must not trigger 80 speculative file requests.
+ $("gallery-more").hidden=false;
+ $("more-photos").hidden=true;
+ text("photo-count","Photos are temporarily unavailable. Please refresh to try again.");
 }
-// Defer initial rendering until the script has initialized the motion observer.
-queueMicrotask(()=>{renderGallery(WEDDING.gallery);discoverGallery().catch(()=>{})});
 $("gallery-prev").addEventListener("click",()=>openGalleryPhoto(currentGalleryIndex-1));$("gallery-next").addEventListener("click",()=>openGalleryPhoto(currentGalleryIndex+1));$("lightbox").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")openGalleryPhoto(currentGalleryIndex-1);if(e.key==="ArrowRight")openGalleryPhoto(currentGalleryIndex+1)});$("close-photo").addEventListener("click",()=>$("lightbox").close());$("lightbox").addEventListener("click",e=>{if(e.target===$("lightbox"))$("lightbox").close()});
 const rsvp=externalUrl(WEDDING.rsvpUrl);if(rsvp){$("rsvp-link").href=rsvp;$("rsvp-link").hidden=false;$("rsvp-disabled").hidden=true;text("rsvp-note",WEDDING.rsvpDeadline?"Please reply by "+WEDDING.rsvpDeadline+".":"Please use the RSVP form to confirm attendance.")}else{text("rsvp-note","Please respond by "+WEDDING.rsvpDeadline+". Kindly confirm your attendance via Facebook Messenger.")};
 let noticeTimer;function notice(message){text("notice",message);$("notice").hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$("notice").hidden=true,3500)}
@@ -545,7 +589,9 @@ function scheduleScore(){if(!scorePlaying||!ctx)return;const t=ctx.currentTime;i
 async function startScore(delay=0){if(scorePlaying)return;try{if(!ctx){ctx=new AudioContextClass();master=ctx.createGain();master.gain.value=.0001;master.connect(ctx.destination)}await ctx.resume();if(scorePlaying)return;scorePlaying=true;scoreNext=ctx.currentTime+delay+.06;scoreBar=0;master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(.0001,ctx.currentTime);master.gain.linearRampToValueAtTime(.45,ctx.currentTime+delay+1.4);scheduleScore();scoreTimer=setInterval(scheduleScore,250);setMusicState(true)}catch{notice("Tap the music button to play the music.")}}
 function stopScore(){scorePlaying=false;clearInterval(scoreTimer);if(ctx&&master){master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setTargetAtTime(.0001,ctx.currentTime,.07);ctx.suspend().catch(()=>{})}setMusicState(false)}
 let localFade=0;
-function playLocal(fade=false){clearInterval(localFade);audio.volume=fade?0:.65;audio.play().then(()=>{if(fade){const start=performance.now();localFade=setInterval(()=>{const elapsed=performance.now()-start;audio.volume=Math.min(.65,Math.max(0,(elapsed-650)/1100)*.65);if(elapsed>=1750)clearInterval(localFade)},40)}}).catch(()=>{audio.volume=.65;notice("Tap the music button to start the soundtrack.")})}
+function playLocal(fade=false){
+ if(!audio.hasAttribute("src"))audio.src=musicUrl;
+ clearInterval(localFade);audio.volume=fade?0:.65;audio.play().then(()=>{if(fade){const start=performance.now();localFade=setInterval(()=>{const elapsed=performance.now()-start;audio.volume=Math.min(.65,Math.max(0,(elapsed-650)/1100)*.65);if(elapsed>=1750)clearInterval(localFade)},40)}}).catch(()=>{audio.volume=.65;notice("Tap the music button to start the soundtrack.")})}
 async function detectUploadedMusic(){
   const candidates=["music/wedding.mp3","music/wedding.mp4"];
   const results=await Promise.all(candidates.map(async file=>{
@@ -556,15 +602,19 @@ async function detectUploadedMusic(){
 }
 function configureMusic(){
   demoMusic=!musicUrl&&WEDDING.preview&&WEDDING.previewMusic&&!!AudioContextClass;
-  if(musicUrl){audio.src=musicUrl;audio.preload="auto";music.hidden=false;audio.addEventListener("play",()=>setMusicState(true));audio.addEventListener("pause",()=>{clearInterval(localFade);setMusicState(false)});music.addEventListener("click",()=>{if(audio.paused)playLocal();else audio.pause()});audio.addEventListener("error",()=>{setMusicState(false);notice("The music is temporarily unavailable.")})}
+  if(musicUrl){music.hidden=false;audio.addEventListener("play",()=>setMusicState(true));audio.addEventListener("pause",()=>{clearInterval(localFade);setMusicState(false)});music.addEventListener("click",()=>{if(audio.paused)playLocal();else audio.pause()});audio.addEventListener("error",()=>{setMusicState(false);notice("The music is temporarily unavailable.")})}
   else if(demoMusic){music.hidden=false;music.title="Wedding instrumental";music.addEventListener("click",()=>{if(scorePlaying)stopScore();else startScore()})}
 }
-const soundtrackReady=(async()=>{if(!musicUrl)musicUrl=await detectUploadedMusic();configureMusic()})();
+const soundtrackReady=(async()=>{if(!musicUrl){
+  const assets=await mediaInfo;
+  musicUrl=assets?safeUrl(assets.music):await detectUploadedMusic();
+ }
+ configureMusic()})();
 function startWeddingMusic(delay){if(musicUrl)playLocal(delay>0);else if(demoMusic)startScore(delay/1000)}
 
 const entrance=$("entrance"),site=$("site"),envelope=$("open-envelope");let opened=false;
 document.body.classList.add("locked");site.inert=true;site.setAttribute("aria-hidden","true");envelope.disabled=true;const tapHint=entrance.querySelector(".tap-hint");tapHint.textContent="Preparing your invitation…";soundtrackReady.finally(()=>{envelope.disabled=false;tapHint.textContent="Tap the silver seal to open";if(!opened)envelope.focus({preventScroll:true})});
-function openInvitation(animate){if(opened)return;opened=true;const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;if(animate)startWeddingMusic(reduced?0:650);if(animate&&!reduced){envelope.classList.add("opening");entrance.classList.add("unsealing");const particles=$("seal-particles"),bounds=envelope.getBoundingClientRect(),frame=particles.getBoundingClientRect();for(let i=0;i<25;i++){const star=create("i","","✦");const a=i*Math.PI*2/25,r=45+(i%5)*23;star.style.cssText="left:"+(bounds.left+bounds.width/2-frame.left)+"px;top:"+(bounds.top+bounds.height*.59-frame.top)+"px;--dx:"+Math.cos(a)*r+"px;--dy:"+Math.sin(a)*r+"px;--delay:"+i%4*40+"ms;--size:"+(8+i%5*2)+"px";particles.append(star)}}setTimeout(()=>{prepareInvitationMotion();entrance.classList.add("leaving");site.inert=false;site.removeAttribute("aria-hidden");document.body.classList.remove("locked");$("hero-title").focus({preventScroll:true});setTimeout(()=>{entrance.hidden=true;$("seal-particles").replaceChildren();document.body.classList.add("invitation-open");initializeInvitationMotion()},reduced?0:850)},animate&&!reduced?720:0)}
+function openInvitation(animate){if(opened)return;opened=true;prepareMedia();const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;if(animate)startWeddingMusic(reduced?0:650);if(animate&&!reduced){envelope.classList.add("opening");entrance.classList.add("unsealing");const particles=$("seal-particles"),bounds=envelope.getBoundingClientRect(),frame=particles.getBoundingClientRect();for(let i=0;i<25;i++){const star=create("i","","✦");const a=i*Math.PI*2/25,r=45+(i%5)*23;star.style.cssText="left:"+(bounds.left+bounds.width/2-frame.left)+"px;top:"+(bounds.top+bounds.height*.59-frame.top)+"px;--dx:"+Math.cos(a)*r+"px;--dy:"+Math.sin(a)*r+"px;--delay:"+i%4*40+"ms;--size:"+(8+i%5*2)+"px";particles.append(star)}}setTimeout(()=>{prepareInvitationMotion();entrance.classList.add("leaving");site.inert=false;site.removeAttribute("aria-hidden");document.body.classList.remove("locked");$("hero-title").focus({preventScroll:true});setTimeout(()=>{entrance.hidden=true;$("seal-particles").textContent="";document.body.classList.add("invitation-open");initializeInvitationMotion()},reduced?0:850)},animate&&!reduced?720:0)}
 envelope.addEventListener("click",()=>openInvitation(true));$("skip-entrance").addEventListener("click",()=>openInvitation(false));entrance.addEventListener("keydown",e=>{if(e.key==="Escape")openInvitation(false);if(e.key==="Tab"){e.preventDefault();(document.activeElement===envelope?$("skip-entrance"):envelope).focus()}});
 $("nav-toggle").addEventListener("click",()=>{const state=$("nav-links").classList.toggle("open");$("nav-toggle").setAttribute("aria-expanded",String(state))});$("nav-links").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{$("nav-links").classList.remove("open");$("nav-toggle").setAttribute("aria-expanded","false")}));
 document.querySelectorAll(".stars").forEach((sky,index)=>{for(let i=0;i<55;i++){const star=create("i");const n=i+index*61;const size=n%11===0?2.8:1+(n%4)*.3;star.style.cssText="left:"+((n*73.37+11)%100)+"%;top:"+((n*n*17.19+3)%100)+"%;width:"+size+"px;height:"+size+"px;--duration:"+(2+n%6)+"s;--opacity:"+(0.25+(n%5)*.13)+";animation-delay:-"+n%7+"s";sky.append(star)}});
@@ -682,3 +732,4 @@ let progressQueued=false;function updateProgress(){const max=document.documentEl
 <noscript><style>#entrance{display:none} .draft{display:block}</style><p style="padding:20px;text-align:center">Please enable JavaScript to view the personalized wedding invitation.</p></noscript>
 </body>
 </html>
+
