@@ -1,0 +1,16 @@
+services:
+  - type: web
+    runtime: static
+    name: midnight-silver-wedding
+    buildCommand: node scripts/build-gallery.cjs
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff

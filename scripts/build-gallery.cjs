@@ -1,0 +1,12 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '../public/photos');
+const gallery = path.join(root, 'gallery');
+const valid = /\.(jpe?g|png|webp)$/i;
+const sort = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
+const files = dir => fs.existsSync(dir) ? fs.readdirSync(dir, {withFileTypes:true}).filter(x=>x.isFile()&&valid.test(x.name)).map(x=>x.name).sort(sort.compare) : [];
+const named = files(gallery).map(name => 'photos/gallery/'+encodeURIComponent(name));
+const old = files(root).filter(name=>/^gallery-\d+\./i.test(name)).map(name=>'photos/'+encodeURIComponent(name));
+const photos = [...old,...named].map((src,i)=>({src,alt:'Justine Froi and Marielle — photograph '+(i+1)}));
+fs.writeFileSync(path.join(root,'gallery-manifest.json'),JSON.stringify(photos,null,2)+'\n');
+console.log('Wedding gallery: '+photos.length+' photos.');
